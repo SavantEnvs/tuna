@@ -1,0 +1,11 @@
+project: savantenvs/tuna
+target: fuzz_spotify
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_spotify/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_spotify
+    libfuzzer: true
+    timeout: 5
+    env:
+      QT_QPA_PLATFORM: offscreen

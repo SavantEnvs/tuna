@@ -1,0 +1,11 @@
+project: savantenvs/tuna
+target: fuzz_itunes_cover
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_itunes_cover/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_itunes_cover
+    libfuzzer: true
+    timeout: 5
+    env:
+      QT_QPA_PLATFORM: offscreen

@@ -1,0 +1,11 @@
+project: savantenvs/tuna
+target: fuzz_web_post
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_web_post/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_web_post
+    libfuzzer: true
+    timeout: 5
+    env:
+      QT_QPA_PLATFORM: offscreen

@@ -1,0 +1,1 @@
+{title} - {artists} [{ALBUM:3}] \{x} {duration} {progress} {release} {status}
